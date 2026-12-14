@@ -302,7 +302,7 @@ params:
         image: "/images/achievement/dj-stripe.svg"
         
       - title: "RFC5545 Calendar Library"
-        content: "Created python-mergecal, an open-source library for merging iCalendar feeds, now powering calendar solutions used by thousands of users."
+        content: "Created python-mergecal, an open-source Python library and CLI for merging RFC5545 iCalendar feeds and .ics files."
         url: "https://github.com/mergecal/python-mergecal"
         image: "/images/achievement/MergeCal.svg"
 
