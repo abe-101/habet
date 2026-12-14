@@ -29,7 +29,7 @@ Hugo ships with several [Built-in Shortcodes](https://gohugo.io/content-manageme
 ```
 
 <br>
-{{< tweet user="abe__101" id="1879593850660081927" >}}
+{{< x user="abe__101" id="1879593850660081927" >}}
 <br>
 
 ## Vimeo Simple Shortcode
