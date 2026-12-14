@@ -317,7 +317,7 @@ params:
     # title: "Custom Name"
     items:
       - title: MergeCal
-        content: "Combine calendars from all major providers into one synchronized calendar. When events change in any of your calendars, your combined calendar automatically stays up to date."
+        content: "A paid service I build and run on my own. It merges calendars from many sources into one live link that stays up to date in Google, Apple or Outlook. Businesses use it to see every booking in one place and stop double bookings. Paying users since 2022 - I handle product, code, billing, support and operations."
         image: /images/projects/mergecal.png
         featured:
           name: MergeCal.org
@@ -325,6 +325,9 @@ params:
         badges:
           - "Python"
           - "Django"
+          - "PostgreSQL"
+          - "Redis"
+          - "Celery"
           - "Bootstrap"
           - "HTMX"
           - "Stripe"
