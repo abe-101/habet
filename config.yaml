@@ -1,5 +1,5 @@
 baseURL: "https://habet.dev"
-languageCode: "en-us"
+locale: "en-us"
 title: "Abe's Portfolio"
 theme: hugo-profile
 
@@ -12,7 +12,8 @@ outputs:
     - "HTML"
     - "RSS"
 
-Paginate: 3
+pagination:
+  pagerSize: 3
 enableRobotsTXT: true
 # disqusShortname: your-disqus-shortname
 # googleAnalytics: G-MEASUREMENT_ID
@@ -182,72 +183,69 @@ params:
 
   # Experience
   experience:
-   enable: true
-   items:
-     - job: "Software Engineer"
-       company: "Vanguard Parking Solutions"
-       companyUrl: "https://vanguardparking.co"
-       date: "Oct 2024 - Apr 2025"
-       content: |
-         Sole developer of the commission and revenue-sharing system. Every lot had its own deal splitting revenue between the lot owner, the salesperson, investors and the company. The system models those agreements, takes in sales data and calculates what each party is owed every month.
-         - Replaced spreadsheets and manual exports from multiple systems
-         - 130 parking lots, $3.5M+ in partner payouts calculated, still in use today
-         - Flexible agreement modeling for tiered and multi-party splits
-         - Built with Django and PostgreSQL
-  
-     - job: "Software Developer"
-       company: "Podpage"
-       date: "July 2024 - Aug 2024"
-       content: |
-         Optimized performance of podcast platform serving 3000+ websites.
-         - Achieved 6x reduction in load on public podcast pages
-         - Enhanced Django backend data fetching processes
-         - Improved efficiency across platform
+    enable: true
+    items:
+      - company: "Vanguard Parking Solutions"
+        companyUrl: "https://vanguardparking.co"
+        jobs:
+          - name: "Software Engineer"
+            date: "Oct 2024 - Apr 2025"
+            content: |
+              Sole developer of the commission and revenue-sharing system. Every lot had its own deal splitting revenue between the lot owner, the salesperson, investors and the company. The system models those agreements, takes in sales data and calculates what each party is owed every month.
+              - Replaced spreadsheets and manual exports from multiple systems
+              - 130 parking lots, $3.5M+ in partner payouts calculated, still in use today
+              - Flexible agreement modeling for tiered and multi-party splits
+              - Built with Django and PostgreSQL
 
-     - job: "Software Developer"
-       company: "One8 Parking"
-       companyUrl: "https://one8.io"
-       date: "Jan 2024 - Sept 2024"
-       info:
-         content: "Contract through Vanguard Parking Solutions"
-       content: |
-         Sole developer of One8, a parking payments platform that replaced a buggy no-code system that double-booked drivers and couldn't handle their pricing rules.
-         - 40+ parking garages, 190K+ reservations, ~$1.95M processed, still running today
-         - Complex pricing and free-parking rules that garage owners configure themselves
-         - Stripe Connect payments, plus an API for their enforcement system and reports their accountants work from directly
+          - name: "Software Developer (One8)"
+            date: "Jan 2024 - Sept 2024"
+            content: |
+              Sole developer of [One8](https://one8.io), a parking payments platform that replaced a buggy no-code system that double-booked drivers and couldn't handle their pricing rules.
+              - 40+ parking garages, 190K+ reservations, ~$1.95M processed, still running today
+              - Complex pricing and free-parking rules that garage owners configure themselves
+              - Stripe Connect payments, plus an API for their enforcement system and reports their accountants work from directly
 
-     - job: "Software Developer"
-       company: "Pay The Boot"
-       date: "Oct 2023 - Jan 2024"
-       info:
-         content: "Contract through Vanguard Parking Solutions"
-       content: |
-         Sole developer of the system that runs wheel-clamping across 15 parking lots. It flags cars that haven't paid, workers clamp them and mark it in the system, and drivers pay their fine online to get the clamp removed.
-         - ~$99K in fines collected online, still in daily use
-         - Real-time email and SMS alerts to operators
-         - Authorize.net payments and an API integration with their enforcement system
-  
-     - job: "Software Developer"
-       company: "Paid Keeper Inc"
-       date: "Jan 2023 - Aug 2023"
-       content: |
-         Built systems for worker management and automated payments.
-         - Developed coordinator dashboard for scheduling and issue management
-         - Created paycheck splitting system with bank account integration
-         - Implemented real-time monitoring with Slack alerts
-         - Built resilient data import system with automated backfilling
-  
-     - job: "Software Developer"
-       company: "Swiss Madison"
-       companyUrl: "https://swissmadison.com"
-       date: "Aug 2023 - Jan 2024"
-       content: |
-         Created shipping process automation platform.
-         - Integrated with sellercloud and multiple shipping quote APIs
-         - Developed algorithms for automated data validation
-         - Built cost optimization system for shipping options
-         - Implemented with Python, Flask and HTMX
-  
+          - name: "Software Developer (Pay The Boot)"
+            date: "Oct 2023 - Jan 2024"
+            content: |
+              Sole developer of the system that runs wheel-clamping across 15 parking lots. It flags cars that haven't paid, workers clamp them and mark it in the system, and drivers pay their fine online to get the clamp removed.
+              - ~$99K in fines collected online, still in daily use
+              - Real-time email and SMS alerts to operators
+              - Authorize.net payments and an API integration with their enforcement system
+
+      - company: "Podpage"
+        jobs:
+          - name: "Software Developer"
+            date: "July 2024 - Aug 2024"
+            content: |
+              Optimized performance of podcast platform serving 3000+ websites.
+              - Achieved 6x reduction in load on public podcast pages
+              - Enhanced Django backend data fetching processes
+              - Improved efficiency across platform
+
+      - company: "Paid Keeper Inc"
+        jobs:
+          - name: "Software Developer"
+            date: "Jan 2023 - Aug 2023"
+            content: |
+              Built systems for worker management and automated payments.
+              - Developed coordinator dashboard for scheduling and issue management
+              - Created paycheck splitting system with bank account integration
+              - Implemented real-time monitoring with Slack alerts
+              - Built resilient data import system with automated backfilling
+
+      - company: "Swiss Madison"
+        companyUrl: "https://swissmadison.com"
+        jobs:
+          - name: "Software Developer"
+            date: "Aug 2023 - Jan 2024"
+            content: |
+              Created shipping process automation platform.
+              - Integrated with sellercloud and multiple shipping quote APIs
+              - Developed algorithms for automated data validation
+              - Built cost optimization system for shipping options
+              - Implemented with Python, Flask and HTMX
+
   # Education
   education:
     enable: false

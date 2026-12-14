@@ -23,7 +23,7 @@ We kicked off with an intro call this week, and wow - what an amazing group of p
 After the call, I synced up with my Navigator to set our weekly meeting time. Having a dedicated mentor through this journey is going to be incredibly helpful.
 
 ![Djangonaut intro call](/images/blog/djangonaut-into-call.jpg)
-{{< tweet user="djangonautspace" id="1891915271599992872" >}}
+{{< x user="djangonautspace" id="1891915271599992872" >}}
 
 ## First Steps
 
@@ -53,7 +53,7 @@ I've been looking at ticket #27775. What's interesting is that there are already
 
 I decided to share the news about joining Djangonaut Space across my social channels. The support and encouragement from the tech community has been amazing!
 
-{{< tweet user="abe__101" id="1889726870200934542" >}}
+{{< x user="abe__101" id="1889726870200934542" >}}
 
 You can also find my announcements on [Bluesky](https://bsky.app/profile/abe-101.bsky.social/post/3lhyokjzfzc2r) and [Fosstodon](https://fosstodon.org/@abe/113992065305806518). It's exciting to see how many people are interested in open source contribution!
 

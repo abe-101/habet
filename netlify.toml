@@ -4,5 +4,5 @@
   ignoreErrors = ["error-remote-getjson"]
 
 [build.environment]
-  HUGO_VERSION = "0.92.0"
+  HUGO_VERSION = "0.172.2"
 
