@@ -191,11 +191,10 @@ params:
           - name: "Software Engineer"
             date: "Oct 2024 - Apr 2025"
             content: |
-              Sole developer of the commission and revenue-sharing system. Every lot had its own deal splitting revenue between the lot owner, the salesperson, investors and the company. The system models those agreements, takes in sales data and calculates what each party is owed every month.
-              - Replaced spreadsheets and manual exports from multiple systems
-              - 130 parking lots, $3.5M+ in partner payouts calculated, still in use today
-              - Flexible agreement modeling for tiered and multi-party splits
-              - Built with Django and PostgreSQL
+              Designed and built the company's commission management system and general ledger end to end as sole developer, working directly with the business to model how their revenue actually splits. It is the system of record for who is owed what and who has been paid. Every parking lot had a different revenue-sharing deal between the lot owner, the salesperson who brought it in, investors, and the company. The system models those agreements, takes in sales data, calculates each party's share, and tracks balances through to payout.
+              - Replaced spreadsheets and manual data exports from multiple systems
+              - 130 parking lots, $3.5M+ in partner payouts tracked to date, still in use today
+              - Django and PostgreSQL, with flexible agreement modeling for tiered and multi-party splits
 
           - name: "Software Developer (One8)"
             date: "Jan 2024 - Sept 2024"
