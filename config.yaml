@@ -340,7 +340,7 @@ params:
             url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fmergecal%2Fmergecal
 
       - title: LeetCode-Bot Discord Application 🤖
-        content: A discord bot that provides solutions to LeetCode problems in multiple programing languages. Active in over 30 Servers.
+        content: A Discord bot that provides solutions to LeetCode problems in multiple programming languages. Used in the NeetCode server with 25,000+ developers and deployed on over 40 servers.
         image: /images/projects/leetcode-bot.png
         featured:
           name: Server Invite
