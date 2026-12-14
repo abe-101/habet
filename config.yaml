@@ -354,14 +354,16 @@ params:
             url: https://github.com/abe-101/leetcode-bot
 
       - title: My Hebrew Dates
-        content: MyHebrewDates is a solution to get reminded about recurring Hebrew calendar based events like birthdays or anniversaries!
+        content: "A free web app that puts Hebrew birthdays, anniversaries and yahrzeits into Google Calendar, Apple Calendar or Outlook, on the right day every year. Hundreds of families use it to keep thousands of dates in their calendars, in English and Hebrew with a full right-to-left layout."
         image: /images/projects/myhebrewdates.jpeg
         featured:
           name: MyHebrewDates.com
           link: https://myhebrewdates.com/
         badges:
-          - "python"
+          - "Python"
           - "Django"
+          - "PostgreSQL"
+          - "Celery"
           - "Bootstrap"
           - "HTMX"
         links:
