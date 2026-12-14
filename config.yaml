@@ -224,18 +224,6 @@ params:
               - Enhanced Django backend data fetching processes
               - Improved efficiency across platform
 
-      - company: "Paid Keeper Inc"
-        companyUrl: "https://keeperewa.com/"
-        jobs:
-          - name: "Software Developer"
-            date: "Jan 2023 - Aug 2023"
-            content: |
-              Built systems for worker management and automated payments.
-              - Developed coordinator dashboard for scheduling and issue management
-              - Created paycheck splitting system with bank account integration
-              - Implemented real-time monitoring with Slack alerts
-              - Built resilient data import system with automated backfilling
-
       - company: "Swiss Madison"
         companyUrl: "https://swissmadison.com"
         jobs:
@@ -247,6 +235,18 @@ params:
               - Developed algorithms for automated data validation
               - Built cost optimization system for shipping options
               - Implemented with Python, Flask and HTMX
+
+      - company: "Paid Keeper Inc"
+        companyUrl: "https://keeperewa.com/"
+        jobs:
+          - name: "Software Developer"
+            date: "Jan 2023 - Aug 2023"
+            content: |
+              Built systems for worker management and automated payments.
+              - Developed coordinator dashboard for scheduling and issue management
+              - Created paycheck splitting system with bank account integration
+              - Implemented real-time monitoring with Slack alerts
+              - Built resilient data import system with automated backfilling
 
   # Education
   education:
