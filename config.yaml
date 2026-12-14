@@ -214,6 +214,7 @@ params:
               - Authorize.net payments and an API integration with their enforcement system
 
       - company: "Podpage"
+        companyUrl: "https://www.podpage.com/"
         jobs:
           - name: "Software Developer"
             date: "July 2024 - Aug 2024"
@@ -224,6 +225,7 @@ params:
               - Improved efficiency across platform
 
       - company: "Paid Keeper Inc"
+        companyUrl: "https://keeperewa.com/"
         jobs:
           - name: "Software Developer"
             date: "Jan 2023 - Aug 2023"
