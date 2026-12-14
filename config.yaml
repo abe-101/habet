@@ -187,13 +187,13 @@ params:
      - job: "Software Engineer"
        company: "Vanguard Parking Solutions"
        companyUrl: "https://vanguardparking.co"
-       date: "Oct 2024 - present"
+       date: "Oct 2024 - Apr 2025"
        content: |
-         Lead developer of a mission-critical financial distribution platform that automates complex revenue sharing agreements and payment reconciliation.
-         - Architected Django-based commission calculation engine handling multi-party revenue sharing
-         - Built robust payment tracking system managing disbursements across stakeholders
-         - Developed real-time analytics dashboards for commission monitoring
-         - Implemented automated calculations supporting tiered structures and dynamic splitting
+         Sole developer of the commission and revenue-sharing system. Every lot had its own deal splitting revenue between the lot owner, the salesperson, investors and the company. The system models those agreements, takes in sales data and calculates what each party is owed every month.
+         - Replaced spreadsheets and manual exports from multiple systems
+         - 130 parking lots, $3.5M+ in partner payouts calculated, still in use today
+         - Flexible agreement modeling for tiered and multi-party splits
+         - Built with Django and PostgreSQL
   
      - job: "Software Developer"
        company: "Podpage"
@@ -208,14 +208,24 @@ params:
        company: "One8 Parking"
        companyUrl: "https://one8.io"
        date: "Jan 2024 - Sept 2024"
+       info:
+         content: "Contract through Vanguard Parking Solutions"
        content: |
-         Created and maintain a comprehensive parking payment platform processing $500K+ in transactions across 30+ US parking lots.
-         - Engineered flexible rate engine supporting time-based pricing, dynamic validation rules, and custom schedules for events
-         - Implemented merchant validation system with configurable time restrictions and custom discount rules
-         - Integrated Stripe Connect for automated revenue distribution and real-time financial reconciliation
-         - Built analytics dashboard tracking real-time transactions, revenue metrics, and validation usage
-         - Created OpenAPI schema with Swagger documentation for third-party integrations
-         - Optimized platform performance through CDN integration and caching strategies
+         Sole developer of One8, a parking payments platform that replaced a buggy no-code system that double-booked drivers and couldn't handle their pricing rules.
+         - 40+ parking garages, 190K+ reservations, ~$1.95M processed, still running today
+         - Complex pricing and free-parking rules that garage owners configure themselves
+         - Stripe Connect payments, plus an API for their enforcement system and reports their accountants work from directly
+
+     - job: "Software Developer"
+       company: "Pay The Boot"
+       date: "Oct 2023 - Jan 2024"
+       info:
+         content: "Contract through Vanguard Parking Solutions"
+       content: |
+         Sole developer of the system that runs wheel-clamping across 15 parking lots. It flags cars that haven't paid, workers clamp them and mark it in the system, and drivers pay their fine online to get the clamp removed.
+         - ~$99K in fines collected online, still in daily use
+         - Real-time email and SMS alerts to operators
+         - Authorize.net payments and an API integration with their enforcement system
   
      - job: "Software Developer"
        company: "Paid Keeper Inc"
