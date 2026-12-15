@@ -295,8 +295,8 @@ params:
     enable: true
     # title: "Custom Name"
     items:
-      - title: "dj-stripe Documentation Overhaul"
-        content: "Led major restructuring of dj-stripe's documentation infrastructure, implementing versioned docs and resolving long-standing navigation issues. Increased developer adoption and reduced support queries."
+      - title: "dj-stripe Maintainer"
+        content: "Maintainer of dj-stripe, the open-source Django library that syncs Stripe data into your database. Rebuilt the docs deployment so every release has its own docs, rewrote the webhooks guide, added Stripe models and webhook handlers for Promotion Codes, Radar, Issuing and Entitlements, and worked on the 2.9 release."
         url: "https://dj-stripe.dev"
         image: "/images/achievement/dj-stripe.svg"
         
