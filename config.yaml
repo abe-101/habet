@@ -235,17 +235,17 @@ params:
               - Built cost optimization system for shipping options
               - Implemented with Python, Flask and HTMX
 
-      - company: "Paid Keeper Inc"
+      - company: "Keeper"
         companyUrl: "https://keeperewa.com/"
         jobs:
           - name: "Software Developer"
-            date: "Jan 2023 - Aug 2023"
+            date: "Jan 2023 - Sep 2023"
             content: |
-              Built systems for worker management and automated payments.
-              - Developed coordinator dashboard for scheduling and issue management
-              - Created paycheck splitting system with bank account integration
-              - Implemented real-time monitoring with Slack alerts
-              - Built resilient data import system with automated backfilling
+              Worked on the team behind Keeper, an earned wage access app that lets home care workers get paid the same day for shifts they've already worked. The app already pulled a lot of data from HHAeXchange, the system home care agencies use to run their schedules. I worked on a project that expanded that data, and the new data powered a dashboard for the agencies' coordinators to manage schedules and issues.
+              - Built monitoring and Slack alerts across the HHAeXchange data pulls that caught bad or missing data in real time
+              - Added automatic retries and a backfill process, so data missed while HHAeXchange was down was recovered without manual work
+              - Integrated a third-party payroll provider to split paychecks, so workers could get part of their pay same-day through the Keeper app
+              - C#, .NET, Entity Framework and SQL Server on GCP
 
   # Education
   education:
