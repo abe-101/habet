@@ -199,7 +199,7 @@ params:
           - name: "Software Developer (One8)"
             date: "Jan 2024 - Sept 2024"
             content: |
-              Sole developer of [One8](https://one8.io), a parking payments platform that replaced a buggy no-code system that double-booked drivers and couldn't handle their pricing rules.
+              Sole developer of [One8](https://one8.io), a parking payments platform that replaced a buggy no-code system that sometimes charged drivers twice and couldn't handle their pricing rules.
               - 40+ parking garages, 190K+ reservations, ~$1.95M processed, still running today
               - Complex pricing and free-parking rules that garage owners configure themselves
               - Stripe Connect payments, plus an API for their enforcement system and reports their accountants work from directly
