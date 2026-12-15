@@ -229,11 +229,11 @@ params:
           - name: "Software Developer"
             date: "Aug 2023 - Jan 2024"
             content: |
-              Created shipping process automation platform.
-              - Integrated with sellercloud and multiple shipping quote APIs
-              - Developed algorithms for automated data validation
-              - Built cost optimization system for shipping options
-              - Implemented with Python, Flask and HTMX
+              Built the first version of a shipping portal for Swiss Madison, a high-end bathroom fixtures brand that ships a lot of orders. Their order system, Sellercloud, didn't fit how the warehouse team handled orders, so I built a portal on top of the Sellercloud API that matched how they worked.
+              - Got the first version working and in use by the warehouse team
+              - Added rate quotes from several shipping carriers so staff could pick the best rate for each shipment
+              - Checked order data before booking to cut data entry mistakes
+              - Python, Flask and HTMX, with Google Sheets for data
 
       - company: "Keeper"
         companyUrl: "https://keeperewa.com/"
