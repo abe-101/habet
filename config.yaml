@@ -169,17 +169,21 @@ params:
     title: "About Me"
     image: "/images/me.png"
     content: |-
-      I specialize in building custom Django applications that solve complex business challenges. With a focus on payment systems and calendar integrations, I've helped companies streamline operations and increase revenue through thoughtful software solutions. From merging complex calendar feeds to automating payment workflows, I transform manual processes into efficient digital systems that drive business growth.
+      I build payment infrastructure. At Kraken I work on payments for the platform utility companies use to bill their customers, integrating providers like Stripe, Adyen and GoCardless behind provider-agnostic APIs. My work covers card payments, UK Direct Debit, ACH and bank account verification.
+
+      Payments has run through most of my career. Before Kraken I built a commission system and general ledger that's tracked $3.5M+ in partner payouts, and a Stripe Connect parking platform that's processed about $1.95M. I've also helped maintain dj-stripe, the open-source library that syncs Stripe data into Django.
+
+      On the side, I build and run my own products. MergeCal has had paying customers since 2022, and I handle the product, code, billing, support and operations myself.
     skills:
       enable: true
-      title: "Core technologies I work with:"
+      title: "What I work with:"
       items:
-        - "Django / DRF"
         - "Python"
+        - "Django"
+        - "Celery"
+        - "GraphQL"
         - "PostgreSQL"
-        - "HTMX"
-        - "Stripe"
-        - "Docker"
+        - "Stripe, Adyen, GoCardless"
 
   # Experience
   experience:
