@@ -185,6 +185,21 @@ params:
   experience:
     enable: true
     items:
+      - company: "Kraken"
+        companyUrl: "https://kraken.tech"
+        jobs:
+          - name: "Software Engineer II"
+            date: "Apr 2025 - Present"
+            content: |
+              I build payment infrastructure at Kraken, the platform utility companies use to bill their customers and collect payments. My work covers card payments, UK Direct Debit, ACH and bank account verification. Most of it is integrating payment service providers behind APIs that work across providers, so a new provider or client builds on what's already there instead of starting over.
+              - Led the Adyen integration for one-off and recurring card payments alongside Stripe. This removed a blocker that was keeping a utility client from moving onto Kraken. Designed the card-on-file update flow, which keeps saved payment methods current when a customer's card details change.
+              - Designed and built a pay-by-link framework that works with any provider, with Stripe as the first one. Support agents generate one-off payment links in Kraken, so utility clients get another way to collect payments without building it into their own portals. Rolled out to multiple clients.
+              - Guided engineers through building Payer Name Verification (PNV) on one GraphQL API that works with any provider: first with Bottomline PTX, then with GoCardless when more clients asked for it. Worked with GoCardless's engineers on a gap in their API, and they extended it to support PNV.
+              - Built outbound ACH credit initiation for customer repayments through J.P. Morgan, including settlement and recipient account resolution and idempotent submission.
+              - Added API timeouts to the Stripe and GoCardless integrations, including a workaround where the GoCardless SDK didn't support timeouts, so slow provider responses don't hold up the rest of the platform.
+              - Co-owned a deadline-driven UK Direct Debit provider migration for three utility clients, finished before the old endpoint shut down.
+              - Python, Django, Celery and GraphQL
+
       - company: "Vanguard Parking Solutions"
         companyUrl: "https://vanguardparking.co"
         jobs:
