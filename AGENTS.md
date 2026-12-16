@@ -44,8 +44,8 @@ Avoid:
   have, leave a clear `TODO:` in the draft and tell Abe.
 - Polishing his voice into something formal. Fix real mistakes (typos, broken links, wrong code); keep the casual tone.
 
-The portfolio pages are the exception: they're a pitch to clients, so they're tighter and more professional. Keep
-them in first person, concrete and short.
+The portfolio pages are the exception: they're for engineers and clients deciding whether to trust Abe's work, so
+they're tighter and more professional. Lead with payments. Keep them in first person, concrete and short.
 
 ## Privacy
 
