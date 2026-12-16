@@ -356,20 +356,6 @@ params:
           - icon: fab fa-twitter
             url: https://twitter.com/intent/tweet?text=Check+it+out:&url=https%3A%2F%2Fgithub.com%2Fmergecal%2Fmergecal
 
-      - title: LeetCode-Bot Discord Application 🤖
-        content: A Discord bot that provides solutions to LeetCode problems in multiple programming languages. Used in the NeetCode server with 25,000+ developers and deployed on over 40 servers.
-        image: /images/projects/leetcode-bot.png
-        featured:
-          name: Server Invite
-          link: https://discord.com/oauth2/authorize?client_id=1052787378718253106&scope=bot+applications.commands&permissions=0
-        badges:
-          - "Python"
-          - "Discord.py"
-          - "Railway.app"
-        links:
-          - icon: fab fa-github
-            url: https://github.com/abe-101/leetcode-bot
-
       - title: My Hebrew Dates
         content: "A free web app that puts Hebrew birthdays, anniversaries and yahrzeits into Google Calendar, Apple Calendar or Outlook, on the right day every year. Hundreds of families use it to keep thousands of dates in their calendars, in English and Hebrew with a full right-to-left layout."
         image: /images/projects/myhebrewdates.jpeg
@@ -388,6 +374,20 @@ params:
             url: https://github.com/abe-101/myhebrewdates
           - icon: fa fa-envelope
             url: mailto:feedback@myhebrewdates.com?subject=Feedback%20on%20MyHebrewDates
+
+      - title: LeetCode-Bot Discord Application
+        content: A Discord bot that provides solutions to LeetCode problems in multiple programming languages. Used in the NeetCode server with 25,000+ developers and deployed on over 40 servers.
+        image: /images/projects/leetcode-bot.png
+        featured:
+          name: Server Invite
+          link: https://discord.com/oauth2/authorize?client_id=1052787378718253106&scope=bot+applications.commands&permissions=0
+        badges:
+          - "Python"
+          - "Discord.py"
+          - "Railway.app"
+        links:
+          - icon: fab fa-github
+            url: https://github.com/abe-101/leetcode-bot
 
   #Contact
   contact:
