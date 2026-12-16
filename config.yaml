@@ -191,13 +191,12 @@ params:
           - name: "Software Engineer II"
             date: "Apr 2025 - Present"
             content: |
-              I build payment infrastructure at Kraken, the platform utility companies use to bill their customers and collect payments. My work covers card payments, UK Direct Debit, ACH and bank account verification. Most of it is integrating payment service providers behind APIs that work across providers, so a new provider or client builds on what's already there instead of starting over.
-              - Led the Adyen integration for one-off and recurring card payments alongside Stripe. This removed a blocker that was keeping a utility client from moving onto Kraken. Designed the card-on-file update flow, which keeps saved payment methods current when a customer's card details change.
-              - Designed and built a pay-by-link framework that works with any provider, with Stripe as the first one. Support agents generate one-off payment links in Kraken, so utility clients get another way to collect payments without building it into their own portals. Rolled out to multiple clients.
-              - Guided engineers through building Payer Name Verification (PNV) on one GraphQL API that works with any provider: first with Bottomline PTX, then with GoCardless when more clients asked for it. Worked with GoCardless's engineers on a gap in their API, and they extended it to support PNV.
-              - Built outbound ACH credit initiation for customer repayments through J.P. Morgan, including settlement and recipient account resolution and idempotent submission.
-              - Added API timeouts to the Stripe and GoCardless integrations, including a workaround where the GoCardless SDK didn't support timeouts, so slow provider responses don't hold up the rest of the platform.
-              - Co-owned a deadline-driven UK Direct Debit provider migration for three utility clients, finished before the old endpoint shut down.
+              I build payment infrastructure at Kraken, the platform utility companies use to bill customers and collect payments. Most of my work is integrating payment providers behind provider-agnostic APIs, across cards, UK Direct Debit, ACH and bank account verification.
+              - Led the Adyen integration for one-off and recurring card payments, which unblocked a utility client's move onto Kraken. Designed the card-on-file update flow.
+              - Designed and built a provider-agnostic pay-by-link framework, with Stripe as the first provider, so support agents can send customers payment links. Rolled out to multiple clients.
+              - Guided engineers through building Payer Name Verification (PNV) on one GraphQL API, first with Bottomline PTX, then GoCardless. Worked with GoCardless to extend their API to support it.
+              - Built outbound ACH credit initiation through J.P. Morgan, with idempotent submission.
+              - Added API timeouts to the Stripe and GoCardless integrations so slow providers don't hold up the platform.
               - Python, Django, Celery and GraphQL
 
       - company: "Vanguard Parking Solutions"
