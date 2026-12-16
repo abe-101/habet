@@ -130,8 +130,8 @@ params:
     enable: true
     intro: "Hi, I'm"
     title: "Abe Hanoka."
-    subtitle: "I automate your success"
-    content: "A Django specialist focused on developing scalable business applications. I create efficient, reliable software that streamlines operations and drives business growth through modern web technologies."
+    subtitle: "I build payment infrastructure."
+    content: "Software engineer at Kraken, integrating payment providers like Stripe, Adyen and GoCardless for the platform utility companies use to bill their customers. Before that, I built ledgers and Stripe Connect platforms, and helped maintain dj-stripe."
     image: /images/profile.png
     bottomImage:
       enable: true
